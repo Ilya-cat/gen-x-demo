@@ -12,7 +12,7 @@ A tiny math utilities library, used as a first-PR practice repo.
 - `divide(a, b)`
 
 Each function takes two numbers and returns the result. `divide` raises a
-`ValueError` if the the divisor is zero.
+`ValueError` if the divisor is zero.
 
 ## Running tests
 
